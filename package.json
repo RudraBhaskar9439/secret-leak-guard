@@ -1,0 +1,29 @@
+{
+  "name": "secret-leak-guard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "screen-aware secret leak detection, built on screenpipe",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "realtime": "bun run scripts/realtime.ts",
+    "demo": "bun run scripts/realtime.ts --demo",
+    "gen:demo": "bun run scripts/gen-demo-secrets.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@screenpipe/js": "^1.0.21",
+    "next": "^15.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.0"
+  }
+}

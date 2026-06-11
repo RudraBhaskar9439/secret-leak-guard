@@ -1,0 +1,14 @@
+/node_modules
+/.next
+/out
+/build
+/.data
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env*
+!.env.example
+bun.lockb
+
+# generated demo secrets (fabricated, but trips secret scanners)
+docs/demo-secrets.txt

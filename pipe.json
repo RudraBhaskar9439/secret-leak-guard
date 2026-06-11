@@ -1,0 +1,11 @@
+{
+  "name": "secret-leak-guard",
+  "description": "watches your screen via OCR and alerts the instant a credential is exposed — api keys, .env values, private keys, seed phrases. local and private.",
+  "version": "0.1.0",
+  "crons": [
+    {
+      "path": "/api/scan",
+      "schedule": "* * * * *"
+    }
+  ]
+}
